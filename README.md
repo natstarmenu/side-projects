@@ -15,3 +15,12 @@ Night mode included. My dogs Tony (Norwich Terrier) and Pediee (chihuahua) hang 
 Every project is a dish: on the stove, prepped, served, or sitting in the pantry.
 
 ![obento](media/obento.gif)
+
+## curb-nudge and tabi
+
+Telegram bots on mochi's schedule (example messages below):
+
+- **curb-nudge** tells me when to move the car for street sweeping.
+- **tabi** sends tomorrow's plan on trips, and pauses curb-nudge while I'm away.
+
+![curb-nudge and tabi](media/bots.png)

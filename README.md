@@ -2,33 +2,9 @@
 
 Projects I'm making while babysitting my AI agents, and the bots that babysit me.
 
-They started as curiosities from running SievePage. I build it with AI agents every day, so I made tools to watch them, then bots to keep my own day on schedule, and now I'm studying how agents look from the other side.
-
-They're one system, not four projects: agents do the work on a schedule, two dashboards show me what's happening, and I decide what ships and what runs next.
+They started as curiosities from running SievePage, and they work as one system: agents run on a schedule, mochi and obento show me what they're doing, and nothing ships until I say so. The bots run my own day the same way.
 
 The dashboards are built with Charm's Bubble Tea. All data shown is mock data.
-
-## How it fits together
-
-```mermaid
-flowchart LR
-  plans[Plans] --> queue[Queued runs]
-  queue --> agents[Scheduled agents]
-  agents --> mochi[mochi]
-  agents --> obento[obento]
-  mochi --> me((Me))
-  obento --> me
-  me -->|merge, plan next| plans
-  sched[Same schedule] --> bots[curb-nudge and tabi]
-  bots --> me
-```
-
-- **Plans become queued runs.** Each project is split into small steps, and agents pick up one step per run.
-- **mochi is the close-up.** The run in progress, and everything scheduled to fire next.
-- **obento is the wide view.** Every project: what's cooking, what's done, and which ones have nothing queued.
-- **I'm the gate.** Agents open pull requests. Merging and starting the next step are my call.
-- **The bots run on the same pattern.** Scheduled jobs that send one message, and they talk to each other: tabi pauses curb-nudge while I'm away.
-- **Whose Fetch looks from the other side.** The server sees an agent arrive and asks who sent it.
 
 ## mochi
 

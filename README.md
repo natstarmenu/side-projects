@@ -2,7 +2,9 @@
 
 Projects I'm making while babysitting my AI agents, and the bots that babysit me.
 
-They're one system, not four projects: agents do the work on a schedule, two dashboards show me what's happening, and I decide what ships and what runs next. The bots point the same setup at my own day.
+They started as curiosities from running SievePage. I build it with AI agents every day, so I made tools to watch them, then bots to keep my own day on schedule, and now I'm studying how agents look from the other side.
+
+They're one system, not four projects: agents do the work on a schedule, two dashboards show me what's happening, and I decide what ships and what runs next.
 
 The dashboards are built with Charm's Bubble Tea. All data shown is mock data.
 
@@ -54,6 +56,8 @@ Telegram bots on mochi's schedule (example messages below):
 ## Whose Fetch Is It Anyway?
 
 Telling live, scheduled, and hijacked AI agents apart from the server. Research in progress, extending the AI crawler controls I built for SievePage.
+
+This is where the projects are heading next: hackathons and research on agents, security, and ML.
 
 ![whose fetch](media/whose-bot.png)
 

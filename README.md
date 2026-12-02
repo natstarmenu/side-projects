@@ -59,4 +59,6 @@ Telling live, scheduled, and hijacked AI agents apart from the server. Research 
 
 ---
 
+More about me at [natalieminyu.com](https://natalieminyu.com).
+
 © 2026 natstarmenu. All rights reserved.

@@ -1,6 +1,8 @@
 # Side projects
 
-Dashboards I made to keep an eye on my AI agents. Built with Charm's Bubble Tea. The data here is mock data.
+Projects I'm making while babysitting my AI agents, and the bots that babysit me.
+
+The dashboards are built with Charm's Bubble Tea. All data shown is mock data.
 
 ## mochi
 
@@ -21,12 +23,16 @@ Every project is a dish: on the stove, prepped, served, or sitting in the pantry
 Telegram bots on mochi's schedule (example messages below):
 
 - **curb-nudge** tells me when to move the car for street sweeping.
-- **tabi** sends tomorrow's plan on trips, and pauses curb-nudge while I'm away.
+- **tabi** sends tomorrow's plan on trips and pauses curb-nudge while I'm away.
 
 ![curb-nudge and tabi](media/bots.png)
 
-## Whose bot is it anyway?
+## Whose Fetch Is It Anyway?
 
-Research in progress on attributing AI agent traffic from the server side, extending the AI crawler controls I built for SievePage.
+Telling live, scheduled, and hijacked AI agents apart from the server. Research in progress, extending the AI crawler controls I built for SievePage.
 
-![whose bot](media/whose-bot.png)
+![whose fetch](media/whose-bot.png)
+
+---
+
+© 2026 natstarmenu. All rights reserved.

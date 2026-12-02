@@ -33,7 +33,7 @@ Telegram bots on mochi's schedule (example messages below):
 
 Telling live, scheduled, and hijacked AI agents apart from the server. Research in progress, extending the AI crawler controls I built for SievePage.
 
-This is where the projects are heading next: hackathons and research on agents, security, and ML.
+Questions like this are what I take to hackathons and research on agents, security, and ML.
 
 ![whose fetch](media/whose-bot.png)
 

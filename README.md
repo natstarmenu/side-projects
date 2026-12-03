@@ -1,6 +1,6 @@
 # Side projects
 
-Questions from building SievePage and posting my art, plus the bots that babysit me.
+Questions from building SievePage and posting my art, plus the cute dashboards I built along the way.
 
 ## Whose Fetch Is It Anyway?
 
@@ -10,9 +10,13 @@ Telling live, scheduled, and hijacked AI agents apart from the server. Research 
 
 ## The Girlfriend Tax
 
-Does dating a pop star tank your fantasy team? I drafted players who dated Olivia Munn and Madison Beer, so I'm checking. Exhibiting my art and working in media brought scrutiny of my family and dating life, and founding a tech company brought far more. SievePage artists are media personalities too. Many stream to large audiences and publicly describe harassment, and audience loss after disclosing a spouse or partner.
+Does dating a pop star tank your fantasy team? I drafted players who dated Olivia Munn and Madison Beer, so I'm checking.
 
-The study looks at NFL players' public relationships with actresses, singers and models: their stats before and after, how the press hands out credit and blame, and what betting markets and AI models do with the same story. Research in progress. Public facts only.
+Exhibiting my art and working in media brought scrutiny of my family and dating life, and founding a tech company brought far more. SievePage artists, many of them streamers, describe the same.
+
+![the girlfriend tax](media/girlfriend-tax.png)
+
+Research in progress on who gets blamed when athletes date celebrities, and whether the stats agree. Public facts only.
 
 ## mochi
 

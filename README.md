@@ -10,7 +10,7 @@ Telling live, scheduled, and hijacked AI agents apart from the server. Research 
 
 ## The Girlfriend Tax
 
-Does dating a pop star tank your fantasy team? I drafted players who dated Olivia Munn and Madison Beer, so I'm checking. Posting my art and working in media drew people prying into my family and dating life, and becoming a tech founder drew a lot more. The artists I build SievePage for are media personalities too. Many stream to big audiences and talk in public about the harassment, and about losing fans after mentioning a husband or boyfriend.
+Does dating a pop star tank your fantasy team? I drafted players who dated Olivia Munn and Madison Beer, so I'm checking. Exhibiting my art and working in media brought scrutiny of my family and dating life, and founding a tech company brought far more. SievePage artists are media personalities too. Many stream to large audiences and publicly describe harassment, and audience loss after disclosing a spouse or partner.
 
 The study looks at NFL players' public relationships with actresses, singers and models: their stats before and after, how the press hands out credit and blame, and what betting markets and AI models do with the same story. Research in progress. Public facts only.
 

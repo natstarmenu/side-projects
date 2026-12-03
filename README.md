@@ -1,10 +1,26 @@
 # Side projects
 
-Projects I'm making while babysitting my AI agents, and the bots that babysit me.
+Questions from building SievePage and posting my art, plus the cute dashboards I built along the way.
 
-The dashboards are built with Charm's Bubble Tea. All data shown is mock data.
+## Whose Fetch Is It Anyway?
+
+Telling live, scheduled, and hijacked AI agents apart from the server. Research in progress, extending the AI crawler controls I built for SievePage.
+
+![whose fetch](media/whose-bot.png)
+
+## The Girlfriend Tax
+
+Does dating a pop star tank your fantasy team? I drafted players who dated Olivia Munn and Madison Beer, so I'm checking.
+
+Exhibiting my art and working in media brought scrutiny of my family and dating life, and founding a tech company brought far more. SievePage artists, many of them streamers, describe the same.
+
+![the girlfriend tax](media/girlfriend-tax.png)
+
+Research in progress on who gets blamed when athletes date celebrities, and whether the stats agree. Public facts only.
 
 ## mochi
+
+The dashboards are built with Charm's Bubble Tea. All data shown is mock data.
 
 What my agents are working on, what's scheduled, and what just finished.
 
@@ -26,12 +42,6 @@ Telegram bots on mochi's schedule (example messages below):
 - **tabi** sends tomorrow's plan on trips and pauses curb-nudge while I'm away.
 
 ![curb-nudge and tabi](media/bots.png)
-
-## Whose Fetch Is It Anyway?
-
-Telling live, scheduled, and hijacked AI agents apart from the server. Research in progress, extending the AI crawler controls I built for SievePage.
-
-![whose fetch](media/whose-bot.png)
 
 ---
 

@@ -10,7 +10,7 @@ Telling live, scheduled, and hijacked AI agents apart from the server. Research 
 
 ## Sabotage an Inspector Agent
 
-Whether an AI inspector that reads a data center's GPU logs can be fooled by faked ones. Research in progress for an AI safety challenge, flipping the bot detection I built for SievePage.
+Whether an AI inspector that reads a data center's GPU logs can be fooled by faked ones. Research in progress for an AI verification challenge, flipping the bot detection I built for SievePage.
 
 ![inspector](media/inspector.png)
 

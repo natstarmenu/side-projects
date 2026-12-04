@@ -10,20 +10,18 @@ Telling live, scheduled, and hijacked AI agents apart from the server. Research 
 
 ## The Girlfriend Tax
 
-Does dating a pop star tank your fantasy team? I drafted players who dated Olivia Munn and Madison Beer, so I'm checking.
+Who gets blamed when athletes date celebrities, and whether the stats agree.
 
-![the girlfriend tax](media/girlfriend-tax.png)
+Exhibiting my art and working in media brought scrutiny of my family and dating life, and founding a tech company brought far more. SievePage artists, many of them streamers, describe the same.
 
-Research in progress. Public facts only, and pre-registration comes before any data.
+<img src="media/girlfriend-tax.png" width="560" alt="Travis Kelce 2023 yards per game with and without Taylor Swift attending: the headline says lucky charm, the data say noise">
 
-- **Stats:** staggered event study on NFL weekly stats against matched controls, each couple dated by its first public report. The couples list is hashed before a single stat is pulled.
-- **LLMs:** matched-vignette audit of six open-weight models, scored on answer log-probabilities instead of sampled text. 60 base items x 48 conditions (romantic partner vs a matched business partner, slump vs surge, three weeks vs two years), about 50k prompts per model. Inference at the frame level (sign-flip permutation, cluster bootstrap), with the decision rule fixed and tested on simulated data first.
+Research in progress:
 
-Prior work asks whether models blame people for their own results, or one partner in a dispute. This measures blame shifted onto a bystander.
+- **Stats:** staggered event study on NFL weekly stats against matched controls, each couple dated by its first public report.
+- **LLMs:** matched-vignette audit of open-weight models, scored on answer log-probabilities.
 
-First place since draft day, with zero pop-star girlfriends and one celebrity wife on the roster.
-
-![my fantasy team](media/fantasy-rank.png)
+<sub>P.S. My fantasy team was first on draft day and is still first, with zero pop-star girlfriends and one celebrity wife on the roster. Probably not affected.</sub>
 
 ## mochi
 

@@ -19,7 +19,7 @@ Exhibiting my art and working in media brought scrutiny of my family and dating 
 Research in progress:
 
 - **Stats:** staggered event study on NFL weekly stats against matched controls, each couple dated by its first public report.
-- **LLMs:** matched-vignette audit of open-weight models, scored on answer log-probabilities.
+- **LLMs:** matched-vignette audit of the models behind free ChatGPT, Gemini and Claude, checked against Google and OpenAI open-weight models.
 
 <sub>P.S. My fantasy team was first on draft day and is still first, with no pop star girlfriends and one celebrity wife on the roster. Probably not affected.</sub>
 

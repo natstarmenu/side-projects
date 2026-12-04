@@ -23,6 +23,10 @@ Research in progress:
 
 <sub>P.S. My fantasy team was first on draft day and is still first, with no pop star girlfriends and one celebrity wife on the roster. Probably not affected.</sub>
 
+## Sabotage an Inspector Agent
+
+Whether an AI inspector that reads a data center's GPU logs can be fooled by faked ones. Research in progress, flipping the bot detection I built for SievePage.
+
 ## mochi
 
 The dashboards are built with Charm's Bubble Tea. All data shown is mock data.

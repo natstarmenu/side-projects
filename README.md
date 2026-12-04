@@ -8,6 +8,12 @@ Telling live, scheduled, and hijacked AI agents apart from the server. Research 
 
 ![whose fetch](media/whose-bot.png)
 
+## Sabotage an Inspector Agent
+
+Whether an AI inspector that reads a data center's GPU logs can be fooled by faked ones. Research in progress for an AI safety challenge, flipping the bot detection I built for SievePage.
+
+![inspector](media/inspector.png)
+
 ## The Girlfriend Tax
 
 Who gets blamed when athletes date celebrities, and whether the stats agree.
@@ -22,10 +28,6 @@ Research in progress:
 - **LLMs:** matched-vignette audit of the models behind free ChatGPT, Gemini and Claude, checked against Google and OpenAI open-weight models.
 
 <sub>P.S. My fantasy team was first on draft day and is still first, with no pop star girlfriends and one celebrity wife on the roster. Probably not affected.</sub>
-
-## Sabotage an Inspector Agent
-
-Whether an AI inspector that reads a data center's GPU logs can be fooled by faked ones. Research in progress, flipping the bot detection I built for SievePage.
 
 ## mochi
 
